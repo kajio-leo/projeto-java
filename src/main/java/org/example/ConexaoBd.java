@@ -15,8 +15,8 @@ public class ConexaoBd implements AutoCloseable {
         basicDataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
         basicDataSource.setUrl(System.getenv().getOrDefault("POKEMON_DB_URL",
                 "jdbc:mysql://localhost:3306/pokemon"));
-        basicDataSource.setUsername(System.getenv().getOrDefault("POKEMON_DB_USUARIO", ""));
-        basicDataSource.setPassword(System.getenv().getOrDefault("POKEMON_DB_SENHA", ""));
+        basicDataSource.setUsername(System.getenv().getOrDefault("POKEMON_DB_USUARIO", "leo"));
+        basicDataSource.setPassword(System.getenv().getOrDefault("POKEMON_DB_SENHA", "L$olindo69"));
         basicDataSource.addConnectionProperty("connectTimeout", "3000");
         basicDataSource.addConnectionProperty("socketTimeout", "5000");
 
